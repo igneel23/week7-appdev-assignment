@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\App development assignment\\Week-7\\task-3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{07271D70-47A6-4B4E-A672-F092725FDE61}|task-3\\task-3.csproj|d:\\app development assignment\\week-7\\task-3\\task-3\\components\\pages\\monkeys.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{07271D70-47A6-4B4E-A672-F092725FDE61}|task-3\\task-3.csproj|solutionrelative:task-3\\components\\pages\\monkeys.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07271D70-47A6-4B4E-A672-F092725FDE61}|task-3\\task-3.csproj|d:\\app development assignment\\week-7\\task-3\\task-3\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{07271D70-47A6-4B4E-A672-F092725FDE61}|task-3\\task-3.csproj|solutionrelative:task-3\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07271D70-47A6-4B4E-A672-F092725FDE61}|task-3\\task-3.csproj|d:\\app development assignment\\week-7\\task-3\\task-3\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{07271D70-47A6-4B4E-A672-F092725FDE61}|task-3\\task-3.csproj|solutionrelative:task-3\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07271D70-47A6-4B4E-A672-F092725FDE61}|task-3\\task-3.csproj|d:\\app development assignment\\week-7\\task-3\\task-3\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{07271D70-47A6-4B4E-A672-F092725FDE61}|task-3\\task-3.csproj|solutionrelative:task-3\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "D:\\App development assignment\\Week-7\\task-3\\task-3\\Components\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "task-3\\Components\\Layout\\MainLayout.razor",
+              "ToolTip": "D:\\App development assignment\\Week-7\\task-3\\task-3\\Components\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "task-3\\Components\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T02:50:42.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "D:\\App development assignment\\Week-7\\task-3\\task-3\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "task-3\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "D:\\App development assignment\\Week-7\\task-3\\task-3\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "task-3\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T02:45:56.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Monkeys.razor",
+              "DocumentMoniker": "D:\\App development assignment\\Week-7\\task-3\\task-3\\Components\\Pages\\Monkeys.razor",
+              "RelativeDocumentMoniker": "task-3\\Components\\Pages\\Monkeys.razor",
+              "ToolTip": "D:\\App development assignment\\Week-7\\task-3\\task-3\\Components\\Pages\\Monkeys.razor*",
+              "RelativeToolTip": "task-3\\Components\\Pages\\Monkeys.razor*",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwMEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T02:45:29.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Home.razor",
+              "DocumentMoniker": "D:\\App development assignment\\Week-7\\task-3\\task-3\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "task-3\\Components\\Pages\\Home.razor",
+              "ToolTip": "D:\\App development assignment\\Week-7\\task-3\\task-3\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "task-3\\Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T02:39:36.024Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+﻿@page "/profile"
+
+<div class="profile-container">
+
+    <h2>Student Profile</h2>
+
+    <!-- Student Photo -->
+    <img src="@photoPath" 
+         alt="Student Photo"
+         class="profile-photo" />
+
+    <!-- Student Name -->
+    <h3 class="profile-name">@studentName</h3>
+
+    <!-- Course Name -->
+    <p class="profile-text">Course: @courseName</p>
+
+    <!-- Batch Year -->
+    <p class="profile-text">Batch Year: @batchYear</p>
+
+</div>
+
+@code {
+    string photoPath = "images/student1.jpg";
+    string studentName = "Nailshey Dhakal";
+    string courseName = "BIT";
+    string batchYear = "2025";
+}

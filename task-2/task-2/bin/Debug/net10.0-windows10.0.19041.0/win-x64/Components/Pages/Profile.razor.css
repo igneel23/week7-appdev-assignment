@@ -1,0 +1,23 @@
+﻿.profile-container {
+    text-align: center;
+    padding: 20px;
+}
+
+.profile-photo {
+    width: 200px;
+    height: auto;
+    border-radius: 12px;
+    margin-top: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.profile-name {
+    margin-top: 20px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.profile-text {
+    font-size: 18px;
+    margin: 5px 0;
+}

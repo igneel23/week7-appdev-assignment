@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="task-2/task-2.csproj">
+    <Deploy />
+  </Project>
+</Solution>
